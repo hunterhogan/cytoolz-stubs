@@ -1,2 +1,2 @@
-# Cytoolz stubs
-Use https://github.com/mgrinshpon/toolz-stubs instead
+# Already typed, improved functions, more functions
+[humpyToolz](https://github.com/hunterhogan/humpyToolz)
